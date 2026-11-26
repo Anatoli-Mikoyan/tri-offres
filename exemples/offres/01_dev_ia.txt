@@ -1,0 +1,4 @@
+Alternant Développeur Automatisation IA
+Contrat : alternance de 12 mois, hybride (2 jours de télétravail).
+Missions : créer des scripts Python qui appellent des API REST, brancher un LLM sur nos outils internes,
+mettre en place des automatisations avec n8n. Code versionné sous Git.

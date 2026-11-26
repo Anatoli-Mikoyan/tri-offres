@@ -1,0 +1,3 @@
+Apprenti Data Engineer
+Contrat d'apprentissage, sur site.
+Stack : Snowflake, SQL, Python, Airflow, Docker. Bonnes pratiques Git et CI/CD.

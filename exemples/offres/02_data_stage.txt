@@ -1,0 +1,3 @@
+Stage Data Analyst
+Stage de 6 mois sur site.
+Vous construirez des tableaux de bord Power BI à partir de requêtes SQL.
