@@ -1,0 +1,7 @@
+{
+  "competences": ["Python", "SQL", "API REST", "Git", "LLM", "automatisation", "JavaScript", "Docker"],
+  "a_apprendre": ["Power BI", "Snowflake", "n8n", "Power Automate", "Airflow"],
+  "contrats": ["alternance"],
+  "teletravail_bonus": true,
+  "exclure": ["bac+5 obligatoire"]
+}
